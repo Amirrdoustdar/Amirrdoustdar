@@ -2,7 +2,7 @@
 
 # Hi, I'm Amir Doustdar 👋
 
-### Backend Developer | Python & Django, FastAPI Specialist
+### Backend Developer | Python & Django Specialist
 
 *Building scalable, maintainable, and testable backend services*
 
@@ -59,9 +59,20 @@ Backend developer with a passion for creating clean, efficient, and scalable Pyt
 
 </td>
 </tr>
-</table>
+<tr>
+<td colspan="3" align="center">
 
-**Tools & Platforms:** GitHub • Postman • Linux • CI/CD • REST API • GraphQL
+### Tools & Platforms
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 ---
 
