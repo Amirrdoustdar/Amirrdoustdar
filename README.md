@@ -19,11 +19,11 @@
 
 Backend developer with a passion for creating clean, efficient, and scalable Python-based solutions. I focus on writing maintainable code, implementing best practices, and architecting robust systems that stand the test of time.
 
-- 🔭 Currently working on backend architecture and API design
-- 🌱 Exploring cloud-native technologies and microservices patterns
-- 💡 Interested in DevOps, containerization, and infrastructure as code
-- 📝 Sharing knowledge through technical writing on Medium
-- 💬 Ask me about Django, FastAPI, Docker, and backend best practices
+-  Currently working on backend architecture and API design
+-  Exploring cloud-native technologies and microservices patterns
+-  Interested in DevOps, containerization, and infrastructure as code
+-  Sharing knowledge through technical writing on Medium
+-  Ask me about Django, FastAPI, Docker, and backend best practices
 
 ---
 
