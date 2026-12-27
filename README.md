@@ -9,6 +9,7 @@ I build REST APIs, authentication infrastructure, and developer tools. Based in 
 ## Featured projects
 
 - **[fastclean](https://github.com/Amirrdoustdar/fastclean)** — CLI that scaffolds production-ready FastAPI projects with Clean Architecture, Docker, tests, and CI. 51 stars, published on PyPI.
+- **[wallet-ledger-api](https://github.com/Amirrdoustdar/wallet-ledger-api)** — Simulated USDT/USDC wallet API on a double-entry ledger: atomic transfers, idempotency keys, HMAC-signed webhooks with retries.
 - **[FastCloak](https://github.com/Amirrdoustdar/FastCloak)** — OAuth2/OIDC reverse proxy with Keycloak SSO, RBAC, and Redis-backed sessions.
 - **[Restaurant_crm](https://github.com/Amirrdoustdar/Restaurant_crm)** — Django/DRF backend with behavioral segmentation and stateful campaign workflows.
 - **[expanse_api](https://github.com/Amirrdoustdar/expanse_api)** — FastAPI + PostgreSQL expense tracking API with JWT auth, reports, and data export.
@@ -22,7 +23,7 @@ I build REST APIs, authentication infrastructure, and developer tools. Based in 
 
 ## Currently
 
-- Building toward Web3/fintech backend work: payment flows, webhooks, and ledger-style transaction handling.
+- Deepening Web3/fintech backend work: payment flows, webhooks, and ledger-style transaction handling.
 - Deepening async Python and background-job patterns (Celery).
 
 ## Contact
